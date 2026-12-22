@@ -7,8 +7,18 @@
 body {
     background-color: var(--color-bg);
     color: var(--color-text);
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 16px;
 }
 
 a {
     color: var(--color-accent);
+}
+
+nav ul {
+    display:flex;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
 }
