@@ -1,0 +1,14 @@
+:root {
+    --color-bg: #faf6f0;
+    --color-text: #362f2a;
+    --color-accent: #865e3c;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+a {
+    color: var(--color-accent);
+}
