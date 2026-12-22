@@ -22,3 +22,31 @@ nav ul {
     list-style: none;
     padding: 0;
 }
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header > a {
+    font-size: 30px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+footer {
+    border-top: 1px solid;
+    margin-top: 48px;
+    padding-top: 16px;
+    color: var(--color-text);
+}
+
+nav a {
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
