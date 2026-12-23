@@ -59,6 +59,14 @@ king880525.github.io/
 | 3 | 글 태그 필터, 프로젝트·취미 페이지 | 이벤트 처리, filter, 날짜 표시 형식, 카드 재사용 |
 | 4 | 다크 모드, 404, 메타 태그, README | localStorage, prefers-color-scheme, Open Graph, Lighthouse |
 
+### 다음 할 일 (2026-12-23 기준, 3주차 진행 중)
+
+- [ ] projects.json 링크에 `https://` 붙이고, project.js에서 카드에 링크(`a` 요소) 그리기
+- [ ] project.js의 `console.log("project")` 지우기, 파일 이름을 projects.js로 맞출지 정하기
+- [ ] 프로젝트 카드 Grid 배치 (넓은 화면 2칸, 600px 이하 1칸)
+- [ ] 취미 페이지 카드
+- [ ] (4주차 다크 모드 때) style.css의 `burlywood`를 색상 변수로 옮기기
+
 ### 완료 기준
 
 - [x] king880525.github.io 주소로 사이트가 열린다
