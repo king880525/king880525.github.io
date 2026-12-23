@@ -1,6 +1,7 @@
 //console.log("연결됨");
 
 function renderPosts(posts, list, headingTag) {
+    list.replaceChildren();
     for(const post of posts) {
         const article = document.createElement("article");
         const title = document.createElement(headingTag);
@@ -42,6 +43,23 @@ async function loadPosts() {
 
     if(postList) {
         renderPosts(posts, postList, "h2"); 
+        const buttons = document.querySelectorAll("#tag-filter button");
+        for(const button of buttons) {
+            button.addEventListener("click", ()=>{
+                for(const other of buttons) {
+                    other.classList.remove("active");
+                }
+                button.classList.add("active");
+                const tag = button.dataset.tag;
+
+                if (tag === "전체" ) {
+                    renderPosts(posts, postList, "h2"); 
+                } else {
+                    const filtered = posts.filter((post) => post.tags.includes(tag));
+                    renderPosts(filtered, postList, "h2"); 
+                }
+            });
+        }
     }
 }
 
