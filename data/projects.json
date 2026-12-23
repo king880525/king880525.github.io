@@ -1,0 +1,8 @@
+[
+   {
+        "title" : "홈페이지 제작 프로젝트",
+        "summary": "취미와 개발에 필요한 홈페이지를 직접 제작하면서 콘텐츠 관리 및 웹 개발에 대한 공부 진행",
+        "techs" : [ "HTML","JavaScript", "CSS" ],
+        "link" : "king880525.github.io"
+    }
+]
