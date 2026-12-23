@@ -50,3 +50,27 @@ nav a {
 nav a:hover {
     text-decoration: underline;
 }
+
+article {
+    border-bottom: 1px dashed burlywood;
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+}
+
+article:last-child {
+    border-bottom: none;
+}
+
+article time {
+    font-size: 14px;
+    color: var(--color-accent);
+}
+
+.tag {
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 13px;
+    margin-right: 6px;
+}
