@@ -59,12 +59,11 @@ king880525.github.io/
 | 3 | 글 태그 필터, 프로젝트·취미 페이지 | 이벤트 처리, filter, 날짜 표시 형식, 카드 재사용 |
 | 4 | 다크 모드, 404, 메타 태그, README | localStorage, prefers-color-scheme, Open Graph, Lighthouse |
 
-### 다음 할 일 (2026-12-23 기준, 3주차 진행 중)
+### 다음 할 일 (2026-12-24 기준, 3주차 진행 중)
 
-- [ ] projects.json 링크에 `https://` 붙이고, project.js에서 카드에 링크(`a` 요소) 그리기
-- [ ] project.js의 `console.log("project")` 지우기, 파일 이름을 projects.js로 맞출지 정하기
-- [ ] 프로젝트 카드 Grid 배치 (넓은 화면 2칸, 600px 이하 1칸)
-- [ ] 취미 페이지 카드
+- [ ] 취미 페이지 카드: hobby.html에 게임·영화·기타 `article` 3개를 "준비 중"으로 직접 작성 (JSON·JS 없이)
+- [ ] style.css의 `#proj-list` 카드 스타일을 class(예: `.card-list`)로 바꿔 projects.html과 hobby.html에서 재사용 (JS가 쓰는 `id="proj-list"`는 유지)
+- [ ] posts.json 2026-12-24 글의 `body` 채우기 (지금은 "본문")
 - [ ] (4주차 다크 모드 때) style.css의 `burlywood`를 색상 변수로 옮기기
 
 ### 완료 기준
@@ -72,7 +71,7 @@ king880525.github.io/
 - [x] king880525.github.io 주소로 사이트가 열린다
 - [ ] 홈, 글, 프로젝트, 취미, 404 페이지가 모두 있다
 - [ ] 휴대폰 화면에서도 레이아웃이 깨지지 않는다
-- [ ] posts.json에 항목을 추가하고 push하면 사이트에 반영된다
+- [x] posts.json에 항목을 추가하고 push하면 사이트에 반영된다
 - [x] 글 태그 필터가 동작한다
 - [ ] 다크 모드 설정이 새로고침 후에도 유지된다
 - [ ] 공개 글을 1개 이상 게시했다
