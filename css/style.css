@@ -92,5 +92,25 @@ article time {
 #tag-filter button.active {
     background-color: var(--color-accent);
     color: var(--color-bg);
+
+}
+
+#proj-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+@media (max-width: 600px) {
+    #proj-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+#proj-list article {
+    border: 1px var(--color-accent) dashed;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 0px;
 }
 
