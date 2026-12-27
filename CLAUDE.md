@@ -22,7 +22,7 @@ king880525.github.io/
 ├── index.html      홈: 한 줄 소개, 관심 분야, 최근 글 3개
 ├── posts.html      공개 글 목록(최신순), 태그 필터
 ├── projects.html   프로젝트 카드
-├── hobby.html      취미(게임·영화·기타) 카드, "준비 중"
+├── hobby.html      취미 기록 카드, 태그로 종류 구분(기타·게임·영화)
 ├── 404.html
 ├── css/style.css   공통 스타일, 색상 변수
 ├── js/common.js    헤더·푸터, 다크 모드
@@ -59,12 +59,15 @@ king880525.github.io/
 | 3 | 글 태그 필터, 프로젝트·취미 페이지 | 이벤트 처리, filter, 날짜 표시 형식, 카드 재사용 |
 | 4 | 다크 모드, 404, 메타 태그, README | localStorage, prefers-color-scheme, Open Graph, Lighthouse |
 
-### 다음 할 일 (2026-12-24 기준, 3주차 진행 중)
+### 다음 할 일 (2026-12-27 기준, 3주차 완료, 4주차 시작)
 
-- [ ] 취미 페이지 카드: hobby.html에 게임·영화·기타 `article` 3개를 "준비 중"으로 직접 작성 (JSON·JS 없이)
-- [ ] style.css의 `#proj-list` 카드 스타일을 class(예: `.card-list`)로 바꿔 projects.html과 hobby.html에서 재사용 (JS가 쓰는 `id="proj-list"`는 유지)
-- [ ] posts.json 2026-12-24 글의 `body` 채우기 (지금은 "본문")
-- [ ] (4주차 다크 모드 때) style.css의 `burlywood`를 색상 변수로 옮기기
+- [ ] style.css의 `burlywood`를 색상 변수로 옮기기 (다크 모드 준비)
+- [ ] 다크 모드: 어두운 색상 변수, `prefers-color-scheme`, 헤더의 전환 버튼, localStorage 저장 (js/common.js)
+- [ ] 404.html 만들기
+- [ ] 메타 태그: description, Open Graph
+- [ ] README에 사이트 소개와 사용 기술 적기
+- [ ] 휴대폰 화면 확인과 Lighthouse 점검
+- [ ] (나중에) 취미 태그 필터와 hobby.json: 태그마다 기록이 두세 개쯤 쌓이면
 
 ### 완료 기준
 
@@ -74,7 +77,7 @@ king880525.github.io/
 - [x] posts.json에 항목을 추가하고 push하면 사이트에 반영된다
 - [x] 글 태그 필터가 동작한다
 - [ ] 다크 모드 설정이 새로고침 후에도 유지된다
-- [ ] 공개 글을 1개 이상 게시했다
+- [x] 공개 글을 1개 이상 게시했다
 - [ ] README에 사이트 소개와 사용 기술을 적었다
 
 ## 기록 운영 원칙
