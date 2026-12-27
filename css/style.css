@@ -95,19 +95,19 @@ article time {
 
 }
 
-#proj-list {
+.card-list {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;
 }
 
 @media (max-width: 600px) {
-    #proj-list {
+    .card-list {
         grid-template-columns: 1fr;
     }
 }
 
-#proj-list article {
+.card-list article {
     border: 1px var(--color-accent) dashed;
     border-radius: 16px;
     padding: 16px;
