@@ -59,10 +59,10 @@ king880525.github.io/
 | 3 | 글 태그 필터, 프로젝트·취미 페이지 | 이벤트 처리, filter, 날짜 표시 형식, 카드 재사용 |
 | 4 | 다크 모드, 404, 메타 태그, README | localStorage, prefers-color-scheme, Open Graph, Lighthouse |
 
-### 다음 할 일 (2026-12-27 기준, 3주차 완료, 4주차 시작)
+### 다음 할 일 (2027-01-01 기준, 4주차 진행 중)
 
-- [ ] style.css의 `burlywood`를 색상 변수로 옮기기 (다크 모드 준비)
-- [ ] 다크 모드: 어두운 색상 변수, `prefers-color-scheme`, 헤더의 전환 버튼, localStorage 저장 (js/common.js)
+- [x] style.css의 `burlywood`를 색상 변수로 옮기기 (다크 모드 준비)
+- [x] 다크 모드: 어두운 색상 변수, `prefers-color-scheme`, 헤더의 전환 버튼, localStorage 저장 (js/common.js)
 - [ ] 404.html 만들기
 - [ ] 메타 태그: description, Open Graph
 - [ ] README에 사이트 소개와 사용 기술 적기
@@ -76,7 +76,7 @@ king880525.github.io/
 - [ ] 휴대폰 화면에서도 레이아웃이 깨지지 않는다
 - [x] posts.json에 항목을 추가하고 push하면 사이트에 반영된다
 - [x] 글 태그 필터가 동작한다
-- [ ] 다크 모드 설정이 새로고침 후에도 유지된다
+- [x] 다크 모드 설정이 새로고침 후에도 유지된다
 - [x] 공개 글을 1개 이상 게시했다
 - [ ] README에 사이트 소개와 사용 기술을 적었다
 
